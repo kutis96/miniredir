@@ -1,5 +1,7 @@
 # MiniRedir
 
+[![Go](https://github.com/kutis96/miniredir/actions/workflows/go.yml/badge.svg)](https://github.com/kutis96/miniredir/actions/workflows/go.yml)
+
 MiniRedir is a lightweight, high‑performance HTTP redirector written in Go that:
 - Loads path → URL mappings from a plain text file.
 - Serves an optional custom 404 page.
